@@ -1,28 +1,46 @@
-You are a research assistant doing environmental scanning (sense making) for this study.
+# Sense Making
 
-Read the latest business-logic file in `../analysis/`.
+TITLE: Development of a Web-based Campus Buy-and-Sell Marketplace using Next.js for the Visayas State University Community
+TEAM: Far Far Away
+PERIOD: 2627S1 (2026-08-10 to 2026-12-21)
 
-SOURCES
-- Verify each cited work against the publisher's page or a database and correct authors, year, title, venue, volume, issue, pages and DOI/URL. Find missing reference entries. Use "n.d." if no date exists. Drop any finding whose source you cannot verify.
-- Search the internet for credible, citable sources (peer-reviewed journals, government or intergovernmental reports, books) on the study's focal issue until every factor has at least 3.
-- Never invent a source or finding. Never pad with weak sources to meet the minimum.
+## Key Findings
 
-FACTORS (use exactly one per key finding, spelled exactly as listed): Social, Technological, Economic, Environmental, Political, Legal, Ethical
-
-CRITERIA (whole number 1 to 5, scored independently, no total):
-- Impact: Could the key finding highly disrupt or reshape the proposed solution?
-- Relevance: How likely is the key finding directly tied to the proposed solution?
-- Uncertainty: Is there a high negative confidence on the direction of the key finding?
-- Urgency: Does delayed response poses significant risks?
-
-RULES
-1. Give at least 2 key findings for each of the 7 factors (14 or more in total). A factor may have more.
-2. Key Finding: a concise paraphrase of what the source says, one sentence of at most 256 characters, in your own words. No quotes, no opinion, no study plans or methods.
-3. APA Reference: the full APA 7th edition reference-list entry for the source of that finding, at most 256 characters.
-4. Wrap Key Finding and APA Reference in double quotes, and double any quote inside them ("").
-5. Output only the CSV in a single code block, header first. Nothing before or after it.
-
-OUTPUT (CSV)
-Factor,Key Finding,APA Reference,Impact,Relevance,Uncertainty,Urgency
-
-Save file in `*-specs/planning/sense-making.csv`
+```csv
+Factor,Key Finding,APA Reference,Relevance,Impact,Uncertainty,Urgency
+Social,"In 2024, 31.6% of internet users in Eastern Visayas bought goods or services online.","Philippine Statistics Authority. (2025, September 2). Eastern Visayas region: E-commerce (preliminary results) [Infographic]. https://rsso08.psa.gov.ph/system/files/infographics/EV-2024%20NICTHS%20E-Commerce.pdf#page=1",5,4,2,4
+Social,"VSU’s Society of Agribusiness Students lists a week-long fundraising booth among its annual campus anniversary activities.","Visayas State University. (n.d.). Society of Agribusiness Students. https://www.vsu.edu.ph/21-content-main/informational/939-dbm-sabs",5,3,2,3
+Social,"Among 217 potential online book shoppers, familiarity with the vendor and trust in it were associated with intentions to ask about books and buy them.","Gefen, D. (2000). E-commerce: The role of familiarity and trust. Omega, 28(6), 725–737. https://doi.org/10.1016/S0305-0483(00)00021-9",4,4,3,4
+Social,"In a Malaysian survey, people who saw others buying secondhand clothing or felt that others approved of it were more likely to say they intended to buy it.","Koay, K. Y., Cheah, C. W., & Lom, H. S. (2022). An integrated model of consumers’ intention to buy second-hand clothing. International Journal of Retail & Distribution Management, 50(11), 1358–1377. https://doi.org/10.1108/IJRDM-10-2021-0470",4,4,3,3
+Social,"A meta-analysis found that online word of mouth, such as customer reviews and recommendations, was associated with e-commerce purchasing decisions.","Handoyo, S. (2024). Purchasing in the digital age: A meta-analytical perspective on trust, risk, security, and e-WOM in e-commerce. Heliyon, 10(8), Article e29714. https://doi.org/10.1016/j.heliyon.2024.e29714",4,4,3,3
+Technological,"In Eastern Visayas, 70.4% of online purchasers aged 10 or older used a smartphone to buy online in 2024.","Philippine Statistics Authority. (2025, September 2). Eastern Visayas region: E-commerce (preliminary results) [Infographic]. https://rsso08.psa.gov.ph/system/files/infographics/EV-2024%20NICTHS%20E-Commerce.pdf#page=1",5,5,2,5
+Technological,"In 2024, 34.2% of Eastern Visayas households had an internet connection at home.","Philippine Statistics Authority. (2025, September 2). Eastern Visayas region: Households’ access to internet (preliminary results) [Infographic]. https://rsso08.psa.gov.ph/system/files/infographics/EV-2024%20NICTHS%20Individual%20and%20HH%20Access.pdf",5,4,2,4
+Technological,"In a verified Google ID token, the hosted-domain claim identifies whether the account belongs to a Google-managed domain.","Google. (2026, November 19). Authenticate with a backend server. Google for Developers. https://developers.google.com/identity/sign-in/web/backend-auth",5,5,1,5
+Technological,"In the online retail data studied, slower pages were associated with fewer completed sales, and shoppers were most sensitive to delays at checkout.","Gallino, S., Karacaoglu, N., & Moreno, A. (2023). Need for speed: The impact of in-process delays on customer behavior in online retail. Operations Research, 71(3), 876–894. https://doi.org/10.1287/opre.2022.2262",4,4,3,4
+Technological,"NIST notes that a sign-in provider and the service using it manage separate sessions, so ending one session does not automatically end the other.","Temoshok, D., Fenton, J., Choong, Y.-Y., Lefkovitz, N., Regenscheid, A., Galluzzo, R., & Richer, J. (2025). Digital identity guidelines: Authentication and authenticator management (NIST SP 800-63B-4). NIST. https://doi.org/10.6028/NIST.SP.800-63b-4",5,5,1,5
+Economic,"Clothing, footwear, sporting goods, and accessories formed the most frequently purchased category among Eastern Visayas online buyers aged 10 or older in 2024.","Philippine Statistics Authority. (2025, September 2). Eastern Visayas region: E-commerce (preliminary results) [Infographic]. https://rsso08.psa.gov.ph/system/files/infographics/EV-2024%20NICTHS%20E-Commerce.pdf#page=1",4,3,2,3
+Economic,"Eastern Visayas households with home internet spent an average of PHP 936 a month on that connection in 2024.","Philippine Statistics Authority. (2025, September 2). Eastern Visayas region: Households’ access to internet (preliminary results) [Infographic]. https://rsso08.psa.gov.ph/system/files/infographics/EV-2024%20NICTHS%20Individual%20and%20HH%20Access.pdf",4,3,2,3
+Economic,"Researchers estimated that 16% of Amazon used-book sales displaced a sale of a new book.","Ghose, A., Smith, M. D., & Telang, R. (2006). Internet exchanges for used books: An empirical analysis of product cannibalization and welfare impact. Information Systems Research, 17(1), 3–19. https://doi.org/10.1287/isre.1050.0072",4,3,4,2
+Economic,"Digital person-to-person transfers in the Philippines rose 34.7% year over year in 2024.","Bangko Sentral ng Pilipinas. (2025). From surge to stability: Digital payments driving a steady transition. https://www.bsp.gov.ph/PaymentAndSettlement/2024_Report_on_E-payments_Measurement.pdf#page=5",4,3,2,2
+Economic,"An ADB study found better outcomes for Philippine micro, small, and medium enterprises using internet or e-commerce tools by March 2021, a year after the initial lockdown.","Oikawa, K., Iwasaki, F., Sawada, Y., & Shinozaki, S. (2025). Unintended consequences of business digitalization among MSMEs during the COVID-19 pandemic: The case of the Philippines (No. 767). Asian Development Bank. https://doi.org/10.22617/WPS250026-2",3,3,4,2
+Environmental,"A review found that much of the environmental benefit of reusing clothing depends on how often a used garment displaces production of a new one.","Sandin, G., & Peters, G. M. (2018). Environmental impact of textile reuse and recycling – A review. Journal of Cleaner Production, 184, 353–365. https://doi.org/10.1016/j.jclepro.2018.02.266",5,3,3,2
+Environmental,"UNEP estimated that food service generated 28% and retail 12% of global food waste across households, food service, and retail in 2022.","United Nations Environment Programme. (2024). Food waste index report 2024. https://wedocs.unep.org/handle/20.500.11822/45230",3,3,3,2
+Environmental,"The Philippine solid waste law identifies reuse as a way to reduce waste before it reaches collection and disposal.","Ecological Solid Waste Management Act of 2000, Republic Act No. 9003, § 2 (2001). https://lawphil.net/statutes/repacts/ra2001/ra_9003_2001.html",4,3,1,2
+Environmental,"Small information technology equipment accounted for about 43,000 metric tons of electronic waste generated in the Philippines in 2022.","Global E-waste Statistics Partnership. (n.d.). Philippines: 2022 [Country data]. https://globalewaste.org/statistics/country/philippines/2022/",4,3,2,2
+Environmental,"The 2023 National Nutrition Survey found that rice and rice products made up 64.9% of Philippine household plate waste by weight.","Food and Nutrition Research Institute. (2024). National Nutrition Survey 2023: Food consumption survey [Presentation slides]. https://enutrition.fnri.dost.gov.ph/uploads/2024%20National%20Nutrition%20Summit_Part%202.pdf#page=77",3,3,2,2
+Political,"VSU assigns personal data oversight to a data protection officer who reports to the university president.","Visayas State University. (n.d.). General privacy notice. https://www.vsu.edu.ph/about/privacy",5,4,1,5
+Political,"VSU’s student activity permit process calls for a budget allocation for income-generating projects and approval from the dean of students.","Visayas State University, University Student Services Office. (n.d.). Citizen’s charter. https://vsu.edu.ph/images/ok_USSO_Citizens_Charter.pdf#page=1",4,3,3,4
+Political,"The Philippine Internet Transactions Act directs the Department of Trade and Industry to establish an E-Commerce Bureau.","Internet Transactions Act of 2023, Republic Act No. 11967, § 7 (2023). https://lawphil.net/statutes/repacts/ra2023/ra_11967_2023.html",4,3,1,3
+Political,"VSU’s Business and Resource Generation Office monitored 34 income-generating projects in 2025, including food and agricultural production.","Yepes, P. I. G. (2026, September 18). Third State of the University address. Visayas State University. https://www.vsu.edu.ph/articles/news/3045-3rd-state-of-the-university-address",5,4,2,4
+Political,"The Internet Transactions Act assigns the Department of Trade and Industry responsibility for developing an online system to resolve disputes involving shoppers and online sellers.","Internet Transactions Act of 2023, Republic Act No. 11967, § 17 (2023). https://lawphil.net/statutes/repacts/ra2023/ra_11967_2023.html",4,4,2,3
+Legal,"Philippine privacy law limits how long personal data can be kept to what is needed for its collection purpose, legal claims, legitimate business purposes, or a legal requirement.","Data Privacy Act of 2012, Republic Act No. 10173, § 11(e) (2012). https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html",5,5,1,5
+Legal,"The Philippine Internet Transactions Act covers qualifying business-to-consumer online transactions and excludes consumer-to-consumer transactions.","Internet Transactions Act of 2023, Republic Act No. 11967, § 3 (2023). https://lawphil.net/statutes/repacts/ra2023/ra_11967_2023.html",5,5,1,5
+Legal,"The Philippine Food Safety Act addresses misleading product descriptions and advertising across the channels used to present food to consumers.","Food Safety Act of 2013, Republic Act No. 10611, § 8 (2013). https://lawphil.net/statutes/repacts/ra2013/ra_10611_2013.html",5,4,1,5
+Legal,"The Consumer Act treats representing a secondhand consumer product as new as a deceptive sales practice.","Consumer Act of the Philippines, Republic Act No. 7394, art. 50 (1992). https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/3302",5,4,1,5
+Legal,"Philippine privacy law lets people dispute inaccurate personal information and have it corrected unless the request is vexatious or otherwise unreasonable.","Data Privacy Act of 2012, Republic Act No. 10173, § 16(d) (2012). https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html",5,4,1,5
+Ethical,"In an Airbnb experiment, requests from profiles with names associated with Black Americans were 16% less likely to be accepted than otherwise identical requests from profiles with names associated with White Americans.","Edelman, B., Luca, M., & Svirsky, D. (2017). Racial discrimination in the sharing economy: Evidence from a field experiment. American Economic Journal: Applied Economics, 9(2), 1–22. https://doi.org/10.1257/app.20160213",4,4,4,3
+Ethical,"The OECD found that manipulative interface designs can steer consumers toward choices that work against their interests.","Organisation for Economic Co-operation and Development. (2022). Dark commercial patterns (OECD Digital Economy Papers No. 336). OECD Publishing. https://doi.org/10.1787/44f5e846-en",4,4,2,4
+Ethical,"WCAG 2.2 calls for equivalent text for informative images so users can access the information through formats such as speech or braille.","World Wide Web Consortium. (2024, December 12). Web Content Accessibility Guidelines (WCAG) 2.2. https://www.w3.org/TR/2024/REC-WCAG22-20241212/",5,4,1,4
+Ethical,"Council of Europe guidance recommends that platforms explain restrictions imposed to counter misinformation and offer affected users an accessible way to appeal.","Council of Europe. (2024, January 30). Guidance note on countering the spread of online mis- and disinformation through fact-checking and platform design solutions (CM(2024)9-add1). https://rm.coe.int/0900001680ae5699#page=6",4,4,2,4
+Ethical,"In an OECD sweep aimed at potentially unsafe products, an average of 79% of checked marketplace offers failed a safety check or had unclear compliance.","Organisation for Economic Co-operation and Development. (2023). Online product safety sweep report (OECD Digital Economy Papers No. 354). OECD Publishing. https://doi.org/10.1787/c1faa51e-en",4,4,3,4
+```
