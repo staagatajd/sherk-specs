@@ -298,7 +298,7 @@ what the denormalizations below address.
 
 ### SQL file versions
 
-Keep server SQL in `db-schema/v<major>.<snapshot>.<patch>.sql`. These filenames track
+Keep server SQL in `design/db-schema/v<major>.<snapshot>.<patch>.sql`. These filenames track
 database history independently of application releases and Git tags.
 
 | Event | File to add | How to use it |
